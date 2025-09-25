@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "soil",
+      "description": "Ploughed field ready for sowing.",
+      "imageUrl": "https://images.unsplash.com/photo-1559115115-961cbac62433?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwbG91Z2hlZCUyMGZpZWxkfGVufDB8fHx8MTc1ODY2NTQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ploughed field"
+    },
+    {
+      "id": "cotton",
+      "description": "A cotton plant with bolls.",
+      "imageUrl": "https://images.unsplash.com/photo-1601276860190-2eec3c916069?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3R0b24lMjBwbGFudHxlbnwwfHx8fDE3NTg2MDMwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cotton plant"
+    },
+    {
+      "id": "sugarcane",
+      "description": "A dense field of sugarcane.",
+      "imageUrl": "https://images.unsplash.com/photo-1646369175924-7d0b5ccaffdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdWdhcmNhbmUlMjBmaWVsZHxlbnwwfHx8fDE3NTg2MDQwMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sugarcane field"
+    },
+    {
+      "id": "maize",
+      "description": "Young maize plants in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1758158486636-dae1692c99c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYWl6ZSUyMGNyb3B8ZW58MHx8fHwxNzU4NjY1NDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "maize crop"
+    },
+    {
+      "id": "farmer-avatar",
+      "description": "Avatar for a farmer user.",
+      "imageUrl": "https://images.unsplash.com/photo-1628600881785-20238ebee731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFybWVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzU4NjAyNDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer portrait"
+    },
+    {
+      "id": "dashboard-hero",
+      "description": "Lush green field under a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1509218541462-aa68e407d0ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmVlbiUyMGZpZWxkfGVufDB8fHx8MTc1ODU5NDk2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green field"
+    },
+    {
+      "id": "disease-detection-placeholder",
+      "description": "Placeholder for disease detection image upload.",
+      "imageUrl": "https://images.unsplash.com/photo-1587334274328-64186a80aeee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwbGFudCUyMGxlYWZ8ZW58MHx8fHwxNzU4NjAwOTQzfDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "plant leaf"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a user.",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1ODY0MDczOHww&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Avatar for a user.",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg1ODI4MTZ8MA&ixlib.rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1707922788733-7fd3adea3fe1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWlsaW5nJTIwaW5kaWFuJTIwZmFybWVyfGVufDB8fHx8MTc1ODcyNjU1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling indian farmer"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1570966087241-20278ac27b2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHdvbWFuJTIwZmFybWVyfGVufDB8fHx8MTc1ODcyNjU1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy woman farmer"
+    },
+    {
+      "id": "feature-weather",
+      "description": "Image for weather feature.",
+      "imageUrl": "https://images.unsplash.com/photo-1705077031869-51b60754302a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWF0aGVyJTIwZm9yZWNhc3QlMjBjaGFydHxlbnwwfHx8fDE3NTg3MjY1NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "weather forecast chart"
+    }
+  ]
+}
